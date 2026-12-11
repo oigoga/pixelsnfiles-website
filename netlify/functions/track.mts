@@ -2,6 +2,11 @@ import type { Context } from "@netlify/functions";
 import { getStore } from "@netlify/blobs";
 
 const ALLOWED_CLICK_LABELS = new Set([
+  "enrol_hero",
+  "enrol_outcomes",
+  "enrol_proof",
+  "enrol_pricing",
+  "enrol_faq",
   "reserve_seat",
   "pay_full_hero",
   "pay_full",
